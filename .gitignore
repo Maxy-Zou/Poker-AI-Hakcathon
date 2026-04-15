@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+pokerenv/
+venv/
+.venv/
+*.log
+*.pid
+agent_logs/
+backups/
+results/
+pipeline_state/
+.playwright-mcp/
+.claude/
